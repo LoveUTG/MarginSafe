@@ -1,0 +1,23 @@
+﻿{
+  "manifest_version": 3,
+  "name": "MarginSafe",
+  "version": "0.1.0",
+  "description": "Helps set protective stop-losses to reduce liquidation risk.",
+  "action": {
+    "default_title": "MarginSafe",
+    "default_popup": "src/popup.html"
+  },
+  "options_page": "src/options.html",
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://*.binance.com/*", "https://*.bybit.com/*"],
+      "js": ["src/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MarginSafe Options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>MarginSafe Options</h1>
+      <section class="panel">
+        <label for="exchange">Default exchange</label>
+        <select id="exchange">
+          <option value="binance">Binance</option>
+          <option value="bybit">Bybit</option>
+        </select>
+      </section>
+      <section class="panel">
+        <label for="mode">Stop-loss mode</label>
+        <select id="mode">
+          <option value="fixed">Fixed %</option>
+          <option value="trailing">Trailing %</option>
+        </select>
+      </section>
+      <button id="save">Save</button>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

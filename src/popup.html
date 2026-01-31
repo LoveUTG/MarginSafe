@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MarginSafe</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>MarginSafe</h1>
+      <p class="sub">Set a stop-loss before you trade.</p>
+      <div class="row">
+        <label for="slPercent">Stop-loss %</label>
+        <input id="slPercent" type="number" min="0.1" step="0.1" value="2" />
+      </div>
+      <button id="save">Save</button>
+      <p class="hint">This is a placeholder UI.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
